@@ -1,0 +1,18 @@
+The University Examination Policy defines the structure and evaluation process for all undergraduate programs.
+
+Each subject is evaluated using two components: Internal Assessment and End Semester Examination.
+
+Internal Assessment carries 40% weightage and includes assignments, quizzes, and mid-term exams. The End Semester Examination carries 60% weightage and is conducted centrally by the university.
+
+To pass a subject, a student must score a minimum of 40% in the End Semester Examination and an overall combined score of at least 50%.
+
+The university follows a 10-point CGPA system. Grades are assigned as follows:
+
+A+ : 9.0 – 10.0  
+A  : 8.0 – 8.9  
+B+ : 7.0 – 7.9  
+B  : 6.0 – 6.9  
+C  : 5.0 – 5.9  
+F  : Below 5.0 (Fail)
+
+CGPA is calculated as the weighted average of grade points obtained in all subjects across semesters.
